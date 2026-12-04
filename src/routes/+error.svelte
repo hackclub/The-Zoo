@@ -1,10 +1,10 @@
 <script>
 	import { page } from '$app/state';
-	import { base } from "$app/paths";
+	import { resolve } from "$app/paths";
 	import { onMount } from "svelte";
 
 	onMount(function() {
-		setTimeout(() => {window.location.href = base + ""}, 2000);
+		setTimeout(() => {window.location.href = resolve("/")}, 2000);
 	})
 </script>
 <style>

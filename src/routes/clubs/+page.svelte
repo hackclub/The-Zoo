@@ -1,9 +1,8 @@
 <script>
-    import Navbar from "$lib/navbar.svelte";
-    import Banner from "$lib/clubbanner.svelte";
-    import Footer from "$lib/footer.svelte";
+    import Navbar from "#lib/navbar.svelte";
+    import Banner from "#lib/clubbanner.svelte";
+    import Footer from "#lib/footer.svelte";
 
-    import { base } from "$app/paths";
 </script>
 <svelte:head>
     <link rel="stylesheet" href="https://css.hackclub.com/theme.css">

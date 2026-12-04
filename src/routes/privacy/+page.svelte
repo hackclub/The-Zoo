@@ -2,8 +2,8 @@
     <link rel="stylesheet" href="https://css.hackclub.com/theme.css">
 </svelte:head>
 <script>
-    import Navbar from "$lib/navbar.svelte";
-    import Footer from "$lib/footer.svelte";
+    import Navbar from "#lib/navbar.svelte";
+    import Footer from "#lib/footer.svelte";
 </script>
 <style>
     #body {

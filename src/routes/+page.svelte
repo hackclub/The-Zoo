@@ -8,9 +8,9 @@
     {/each}
 </svelte:head>
 <script>
-    import Navbar from "$lib/navbar.svelte"
-    import Banner from "$lib/banner.svelte"
-    import Footer from "$lib/footer.svelte"
+    import Navbar from "#lib/navbar.svelte"
+    import Banner from "#lib/banner.svelte"
+    import Footer from "#lib/footer.svelte"
     import { onMount } from "svelte";
 
     let mode = $state(1);
